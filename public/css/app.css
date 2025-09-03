@@ -1,0 +1,77 @@
+/* Styles de base */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Polices */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap');
+
+/* Styles généraux */
+body {
+    font-family: 'Figtree', sans-serif;
+    @apply antialiased bg-gray-100;
+}
+
+/* Styles du formulaire */
+.min-h-screen {
+    min-height: 100vh;
+}
+
+/* Styles des cartes */
+.bg-white {
+    background-color: #fff;
+}
+
+.rounded-lg {
+    border-radius: 0.5rem;
+}
+
+.shadow-md {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Styles des boutons */
+.btn-primary {
+    @apply bg-blue-600 text-white font-medium py-2 px-4 rounded-md hover:bg-blue-700 transition-colors duration-200;
+}
+
+.btn-secondary {
+    @apply bg-gray-200 text-gray-800 font-medium py-2 px-4 rounded-md hover:bg-gray-300 transition-colors duration-200;
+}
+
+/* Styles des champs de formulaire */
+.input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+/* Styles des messages d'erreur */
+.error-message {
+    @apply text-red-600 text-sm mt-1;
+}
+
+/* Styles des liens */
+.link {
+    @apply text-blue-600 hover:text-blue-800 hover:underline;
+}
+
+/* Styles des alertes */
+.alert {
+    @apply p-4 mb-4 rounded-md;
+}
+
+.alert-success {
+    @apply bg-green-100 text-green-800;
+}
+
+.alert-error {
+    @apply bg-red-100 text-red-800;
+}
+
+/* Styles de la navigation */
+.nav-link {
+    @apply px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-gray-100;
+}
+
+.nav-link.active {
+    @apply bg-gray-200;
+}
